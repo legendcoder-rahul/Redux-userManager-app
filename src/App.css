@@ -1,0 +1,48 @@
+h1{
+    text-align: center;
+    margin: 20px auto;
+}
+
+.input{
+    height: 30vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;     
+    grid-template-rows: 1fr 1fr;      
+    gap: 10px;
+    place-items: center;
+    padding: 0px 10px;
+}
+
+input{
+    padding: 10px;
+    width: 100%;
+    grid-row: 2fr auto;
+    margin: 2px 2px;
+    border-radius: 8px;
+}
+
+button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+
+}
+.card{
+    background-color: white;
+    color: black;
+    width: 30vw;
+    height: 40vh;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.card img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin: 10px 40px;
+}
+.detail{
+    padding: 10px 10px;
+}
